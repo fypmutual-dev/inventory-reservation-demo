@@ -1,0 +1,1 @@
+REQ-001 [reserve_stock]: The system shall accept integer-annotated inputs `stock` and `ordered`. When `stock >= ordered`, it shall return `stock - ordered`. When `stock < ordered`, it shall return `stock`.
